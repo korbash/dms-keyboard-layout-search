@@ -3,6 +3,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -39,7 +40,7 @@ PluginSettings {
         }
     }
 
-    DankButton {
+    DButton {
         text: I18n.trFor("keyboardLayoutSearch", "Reload keyboard layouts")
         enabled: root.instance !== null && !root.instance.loading
         onClicked: root.instance.reloadLayouts()
